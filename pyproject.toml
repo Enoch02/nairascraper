@@ -1,0 +1,17 @@
+[build-system]
+build-backend = "setuptools.build_meta"
+requires = ["setuptools>=65.5.0", "wheel"]
+
+[project]
+authors = [{name = "Enoch", email = "adesanyaenoch@proton.me"}]
+dependencies = [
+  "beautifulsoup4 >= 4.12.3",
+  "requests >= 2.31.0",
+]
+description = "A CLI application that searches Nairaland tech market for specific posts"
+name = "ens"
+readme = "README.md"
+version = "0.0.1"
+
+[project.scripts]
+ens = "ens.main:main"
